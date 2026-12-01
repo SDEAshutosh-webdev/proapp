@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "SCIPL Office - Role-based Workspace",
+  "name": "SCIPL Office",
   "short_name": "SCIPL Office",
-  "description": "SCIPL executive and employee workspace",
+  "description": "Unified company task management and performance demo",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
